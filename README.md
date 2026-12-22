@@ -1,6 +1,6 @@
 # Does H&M club membership raise spending?
 
-An observational causal study (course project, NTU): what would **non-members** have spent
+An observational causal study: what would **non-members** have spent
 if they had joined the club? Estimated with propensity-score weighting, doubly robust
 estimators and an E-value sensitivity analysis.
 
